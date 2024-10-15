@@ -1,1 +1,6 @@
-[Обучение в режиме онлайн консультации](https://github.com/Tombraider2006/K1/blob/main/kurs.md)
+
+
+[Обучение](kurs.md)
+> [дополнительные материалы](dop_kurs.md)
+
+[разные советы](ferma.md)
