@@ -1,0 +1,1 @@
+[Обучение в режиме онлайн консультации](https://github.com/Tombraider2006/K1/blob/main/kurs.md)
